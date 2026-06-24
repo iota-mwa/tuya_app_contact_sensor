@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2560">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff7ed"/>
+      <stop offset="1" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="door" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dfe7ef"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#334155" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="2560" fill="url(#bg)"/>
+  <text x="800" y="190" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#111827">Physical Door Simulation</text>
+  <text x="800" y="270" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#64748b">Click the door to close it</text>
+  <rect x="330" y="500" width="940" height="1480" rx="28" fill="#e2e8f0" filter="url(#shadow)"/>
+  <rect x="390" y="560" width="820" height="1360" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="10"/>
+  <polygon points="420,600 1030,445 1030,2085 420,1870" fill="url(#door)" stroke="#cbd5e1" stroke-width="10" filter="url(#shadow)"/>
+  <circle cx="930" cy="1260" r="34" fill="#94a3b8"/>
+  <circle cx="930" cy="1260" r="15" fill="#f8fafc"/>
+  <g transform="translate(760 690)">
+    <rect x="0" y="0" width="105" height="245" rx="36" fill="#ffffff" stroke="#cbd5e1" stroke-width="7"/>
+    <circle cx="78" cy="34" r="12" fill="#f97316"/>
+    <rect x="220" y="42" width="48" height="160" rx="22" fill="#ffffff" stroke="#cbd5e1" stroke-width="6"/>
+    <path d="M106 124 C145 105 178 105 218 124" stroke="#f97316" stroke-width="10" stroke-linecap="round" fill="none"/>
+  </g>
+  <rect x="260" y="2070" width="1080" height="180" rx="34" fill="#ffffff" stroke="#fed7aa"/>
+  <text x="800" y="2155" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#111827">Door is currently OPEN</text>
+  <text x="800" y="2215" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#64748b">Close the real door to trigger the sensor.</text>
+</svg>

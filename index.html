@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tuya Contact Sensor Practice Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="trainer-panel" aria-label="Training instructions">
+      <div>
+        <p class="eyebrow">Student Practice</p>
+        <h1>Tuya Contact Sensor Practice</h1>
+        <p id="instruction" class="instruction">What do you click next?</p>
+      </div>
+
+      <div class="progress-wrap" aria-label="Progress">
+        <div class="progress-text"><span id="stepLabel">Step 1 of 11</span></div>
+        <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+      </div>
+
+      <div class="controls">
+        <button id="backBtn" type="button" class="secondary">Back</button>
+        <button id="resetBtn" type="button" class="secondary">Restart</button>
+      </div>
+
+      <p class="note">This is a safe web simulation. It does not connect to any real device or Wi‑Fi network.</p>
+    </section>
+
+    <section class="phone-wrap" aria-label="Phone simulation">
+      <div class="demo-stack">
+        <div id="phone" class="phone">
+          <img id="screen" class="screen" src="images/step00-main-page.jpg" alt="Tuya app simulation screen" />
+          <button id="hotspot" class="hotspot" type="button" aria-label="Clickable area"></button>
+          <div id="simulatedBanner" class="simulated-banner" aria-live="polite">
+            <div class="banner-icon">!</div>
+            <span id="simulatedBannerText">The sensor is closed</span>
+            <span class="banner-close">×</span>
+          </div>
+          <div id="completionOverlay" class="completion-overlay" aria-hidden="true">
+            <div class="completion-card">
+              <div class="completion-check">✓</div>
+              <h2>Practice complete</h2>
+              <p>The contact sensor was added and tested for open/close status changes.</p>
+              <button type="button">Restart practice</button>
+            </div>
+          </div>
+          <div id="toast" class="toast" role="status" aria-live="polite"></div>
+          <div id="connectingOverlay" class="connecting-overlay" aria-hidden="true">
+            <div class="connecting-card">
+              <div class="loader"></div>
+              <p>Simulating device discovery…</p>
+              <button id="skipBtn" type="button">Skip wait</button>
+            </div>
+          </div>
+        </div>
+
+        <button id="externalDoor" class="external-door" type="button" aria-label="Physical door simulator">
+          <span class="external-door-title">Physical Door Simulation</span>
+          <img id="externalDoorImg" src="images/physical-door-closed.svg" alt="Physical door" />
+          <span id="externalDoorLabel" class="external-door-label">Physical door</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
